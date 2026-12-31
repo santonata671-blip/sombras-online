@@ -1,0 +1,12 @@
+{
+  "name": "sombras-de-ventara-online",
+  "version": "1.0.0",
+  "description": "Sombras de Ventara multijogador: salas com código de 4 letras",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.21.0",
+    "socket.io": "^4.8.0"
+  }
+}
